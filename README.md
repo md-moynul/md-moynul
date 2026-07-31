@@ -81,6 +81,42 @@ When I step away from the screen, you might find me exploring new tech communiti
 ## 🚀 Featured Projects
 
 <table>
+  <tr>
+<td width="50%" valign="top">
+
+### 🩺 Smart Health
+**Healthcare Management Platform**
+
+[![Live](https://img.shields.io/badge/Live-Demo-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://smart-health-cyan.vercel.app/)
+[![Frontend](https://img.shields.io/badge/Frontend-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/md-moynul/smart-health)
+[![Backend](https://img.shields.io/badge/Backend-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/md-moynul/smart-health-backend)
+
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+A healthcare management platform with Patient, Doctor, and Admin portals for appointments, records, and streamlined care coordination.
+
+</td>
+<td width="50%" valign="top">
+
+### 🍕 Pizzapoint
+**Full-Stack Pizza Delivery App**
+
+[![Live](https://img.shields.io/badge/Live-Demo-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://pizzapoint-wheat.vercel.app/)
+[![Frontend](https://img.shields.io/badge/Frontend-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/md-moynul/pizzapoint)
+[![Backend](https://img.shields.io/badge/Backend-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/md-moynul/pizzapoint-server)
+
+![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+A full-stack pizza ordering and delivery platform with a Next.js/HeroUI frontend and an Express + TypeScript backend connected to MongoDB Atlas.
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
