@@ -1,4 +1,9 @@
-<div align="center">
+<!-- <img width="1600" height="1200" alt="kurbani-hat" src="https://github.com/user-attachments/assets/64fa870d-bdfe-41ef-99c3-e0020ac56a27" />
+<img width="1600" height="1200" alt="keenkeper" src="https://github.com/user-attachments/assets/4806a159-ff9d-4683-bb5b-a20749e8f406" />
+<img width="1600" height="1200" alt="recipely" src="https://github.com/user-attachments/assets/f4487d0a-8cf8-4fb9-b371-b249e1bad6e8" />
+<img width="1600" height="1200" alt="pizzapoint" src="https://github.com/user-attachments/assets/702832d8-d343-4d90-8089-845bcc0d480b" />
+<img width="1600" height="1200" alt="smart-health" src="https://github.com/user-attachments/assets/ea371994-b7e2-44d5-9e56-29042eef8339" />
+<div align="center"> -->
 <img width="1584" height="396" alt="Grey and Black Simple Marketing LinkedIn Banner" src="https://github.com/user-attachments/assets/b9e7411e-6b6d-4fc9-91a6-de27417ff805" />
 <!-- <img width="1400" height="349" alt="1780512258644" src="https://github.com/user-attachments/assets/8b4d2b85-3ff2-475e-9ce9-b273cbe41c55" /> -->
 
@@ -82,111 +87,143 @@ When I step away from the screen, you might find me exploring new tech communiti
 
 <table>
   <tr>
-<td width="50%" valign="top">
+    <td width="50%" valign="top">
+      <h3>🩺 Smart Health</h3>
+      <b>Healthcare Management Platform</b>
+      <br/><br/>
+      <img src="https://github.com/user-attachments/assets/ea371994-b7e2-44d5-9e56-29042eef8339" width="100%" alt="Smart Health" style="border-radius: 10px;" />
+      <br/><br/>
+      <a href="https://smart-health-cyan.vercel.app/">
+        <img src="https://img.shields.io/badge/Live-Demo-6366F1?style=flat-square&logo=vercel&logoColor=white" />
+      </a>
+      <a href="https://github.com/md-moynul/smart-health">
+        <img src="https://img.shields.io/badge/Frontend-Repo-181717?style=flat-square&logo=github&logoColor=white" />
+      </a>
+      <a href="https://github.com/md-moynul/smart-health-backend">
+        <img src="https://img.shields.io/badge/Backend-Repo-181717?style=flat-square&logo=github&logoColor=white" />
+      </a>
+      <br/>
+      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+      <br/><br/>
+      A healthcare management platform with Patient, Doctor, and Admin portals for appointments, records, and streamlined care coordination.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍕 Pizzapoint</h3>
+      <b>Full-Stack Pizza Delivery App</b>
+      <br/><br/>
+      <img src="https://github.com/user-attachments/assets/702832d8-d343-4d90-8089-845bcc0d480b" width="100%" alt="Pizzapoint" style="border-radius: 10px;" />
+      <br/><br/>
+      <a href="https://pizzapoint-wheat.vercel.app/">
+        <img src="https://img.shields.io/badge/Live-Demo-6366F1?style=flat-square&logo=vercel&logoColor=white" />
+      </a>
+      <a href="https://github.com/md-moynul/pizzapoint">
+        <img src="https://img.shields.io/badge/Frontend-Repo-181717?style=flat-square&logo=github&logoColor=white" />
+      </a>
+      <a href="https://github.com/md-moynul/pizzapoint-server">
+        <img src="https://img.shields.io/badge/Backend-Repo-181717?style=flat-square&logo=github&logoColor=white" />
+      </a>
+      <br/>
+      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
+      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+      <br/><br/>
+      A full-stack pizza ordering and delivery platform with a Next.js/HeroUI frontend and an Express + TypeScript backend connected to MongoDB Atlas.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🍳 Reciply</h3>
+      <b>Recipe Management & Discovery Platform</b>
+      <br/><br/>
+      <img src="https://github.com/user-attachments/assets/f4487d0a-8cf8-4fb9-b371-b249e1bad6e8" width="100%" alt="Reciply" style="border-radius: 10px;" />
+      <br/><br/>
+      <a href="https://recipely-beta.vercel.app/">
+        <img src="https://img.shields.io/badge/Live-Demo-6366F1?style=flat-square&logo=vercel&logoColor=white" />
+      </a>
+      <a href="https://github.com/md-moynul/recipely">
+        <img src="https://img.shields.io/badge/Frontend-Repo-181717?style=flat-square&logo=github&logoColor=white" />
+      </a>
+      <a href="https://github.com/md-moynul/recipely-server">
+        <img src="https://img.shields.io/badge/Backend-Repo-181717?style=flat-square&logo=github&logoColor=white" />
+      </a>
+      <br/>
+      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+      <img src="https://img.shields.io/badge/Better_Auth-6366F1?style=flat-square&logoColor=white" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+      <br/><br/>
+      A beautiful recipe sharing and management platform. Users can browse, save, create, and discover recipes with modern UI and secure authentication.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🏟️ SportNest</h3>
+      <b>Full-Stack Sports Booking Platform</b>
+      <br/><br/>
+      <!-- SportNest এর ছবি এখনো দেননি -->
+      <a href="https://sportnest-gamma.vercel.app">
+        <img src="https://img.shields.io/badge/Live-Demo-6366F1?style=flat-square&logo=vercel&logoColor=white" />
+      </a>
+      <a href="https://github.com/md-moynul/sportnest">
+        <img src="https://img.shields.io/badge/Frontend-Repo-181717?style=flat-square&logo=github&logoColor=white" />
+      </a>
+      <a href="https://github.com/md-moynul/sportnest-server">
+        <img src="https://img.shields.io/badge/Backend-Repo-181717?style=flat-square&logo=github&logoColor=white" />
+      </a>
+      <br/>
+      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+      <br/><br/>
+      A comprehensive platform for booking sports slots and managing venues. Features JWT authentication, real-time updates, and smooth user experience.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐄 QurbaniHat</h3>
+      <b>Livestock Booking Platform</b>
+      <br/><br/>
+      <img src="https://github.com/user-attachments/assets/64fa870d-bdfe-41ef-99c3-e0020ac56a27" width="100%" alt="QurbaniHat" style="border-radius: 10px;" />
+      <br/><br/>
+      <a href="https://qurbani-hat-nine.vercel.app/">
+        <img src="https://img.shields.io/badge/Live-Demo-6366F1?style=flat-square&logo=vercel&logoColor=white" />
+      </a>
+      <a href="https://github.com/md-moynul/qurbani-hat">
+        <img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" />
+      </a>
+      <br/>
+      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
+      <img src="https://img.shields.io/badge/Better_Auth-6366F1?style=flat-square&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+      <br/><br/>
+      Modern platform for browsing, filtering, and booking livestock. Implements secure authentication and real-time search/filter functionality.
+    </td>
+    <td width="50%" valign="top">
+      <h3>✅ Keen Keeper</h3>
+      <b>Smart Task Management Platform</b>
+      <br/><br/>
+      <img src="https://github.com/user-attachments/assets/4806a159-ff9d-4683-bb5b-a20749e8f406" width="100%" alt="Keen Keeper" style="border-radius: 10px;" />
+      <br/><br/>
+      <a href="https://keen-keeper-iota.vercel.app/">
+        <img src="https://img.shields.io/badge/Live-Demo-6366F1?style=flat-square&logo=vercel&logoColor=white" />
+      </a>
+      <a href="https://github.com/md-moynul/keen-keeper">
+        <img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" />
+      </a>
+      <br/>
+      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
+      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+      <img src="https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      <br/><br/>
+      Intuitive task manager with drag-and-drop functionality, categorization, and progress tracking.
+    </td>
+  </tr>
+</table><img width="1600" height="1200" alt="sportnest" src="https://github.com/user-attachments/assets/7a3825d9-9850-4a98-9e81-173c74a6befc" />
+<img width="1600" height="1200" alt="sportnest" src="https://github.com/user-attachments/assets/6fc04416-3c28-42f4-8834-2109521a12a3" />
 
-### 🩺 Smart Health
-**Healthcare Management Platform**
-
-[![Live](https://img.shields.io/badge/Live-Demo-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://smart-health-cyan.vercel.app/)
-[![Frontend](https://img.shields.io/badge/Frontend-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/md-moynul/smart-health)
-[![Backend](https://img.shields.io/badge/Backend-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/md-moynul/smart-health-backend)
-
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-A healthcare management platform with Patient, Doctor, and Admin portals for appointments, records, and streamlined care coordination.
-
-</td>
-<td width="50%" valign="top">
-
-### 🍕 Pizzapoint
-**Full-Stack Pizza Delivery App**
-
-[![Live](https://img.shields.io/badge/Live-Demo-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://pizzapoint-wheat.vercel.app/)
-[![Frontend](https://img.shields.io/badge/Frontend-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/md-moynul/pizzapoint)
-[![Backend](https://img.shields.io/badge/Backend-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/md-moynul/pizzapoint-server)
-
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-A full-stack pizza ordering and delivery platform with a Next.js/HeroUI frontend and an Express + TypeScript backend connected to MongoDB Atlas.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🍳 Reciply
-**Recipe Management & Discovery Platform**
-
-[![Live](https://img.shields.io/badge/Live-Demo-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://recipely-beta.vercel.app/)
-[![Frontend](https://img.shields.io/badge/Frontend-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/md-moynul/recipely)
-[![Backend](https://img.shields.io/badge/Backend-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/md-moynul/recipely-server)
-
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Better Auth](https://img.shields.io/badge/Better_Auth-6366F1?style=flat-square&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-A beautiful recipe sharing and management platform. Users can browse, save, create, and discover recipes with modern UI and secure authentication.
-
-</td>
-<td width="50%" valign="top">
-
-### 🏟️ SportNest
-**Full-Stack Sports Booking Platform**
-
-[![Live](https://img.shields.io/badge/Live-Demo-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://sportnest-gamma.vercel.app)
-[![Frontend](https://img.shields.io/badge/Frontend-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/md-moynul/sportnest)
-[![Backend](https://img.shields.io/badge/Backend-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/md-moynul/sportnest-server)
-
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-A comprehensive platform for booking sports slots and managing venues. Features JWT authentication, real-time updates, and smooth user experience.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🐄 QurbaniHat
-**Livestock Booking Platform**
-
-[![Live](https://img.shields.io/badge/Live-Demo-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://qurbani-hat-nine.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/md-moynul/qurbani-hat)
-
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js)
-![Better Auth](https://img.shields.io/badge/Better_Auth-6366F1?style=flat-square&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-Modern platform for browsing, filtering, and booking livestock. Implements secure authentication and real-time search/filter functionality.
-
-</td>
-<td width="50%" valign="top">
-
-### ✅ Keen Keeper
-**Smart Task Management Platform**
-
-[![Live](https://img.shields.io/badge/Live-Demo-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://keen-keeper-iota.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/md-moynul/keen-keeper)
-
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-Intuitive task manager with drag-and-drop functionality, categorization, and progress tracking.
-
-</td>
-
-</tr>
-</table>
 
 ---
 
