@@ -226,15 +226,14 @@ When I step away from the screen, you might find me exploring new tech communiti
   </tr>
 </table>
 
-
 ---
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
-
-
+[![Moynul's GitHub Stats](https://github-readme-stats.vercel.app/api?username=md-moynul&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+[![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=md-moynul&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
 
 </div>
 
