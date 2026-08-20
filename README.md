@@ -39,6 +39,7 @@ When I step away from the screen, you might find me exploring new tech communiti
 - 💡 Building full-stack applications with modern tools (Next.js, Tailwind, MongoDB)
 - 🤝 Open to **collaborations**, freelance opportunities, and knowledge sharing
 - 📚 Continuously improving skills in TypeScript, system design, and scalable architectures
+
 ## 💁 Talking about Personal Stuff
 ---
 
@@ -56,6 +57,7 @@ When I step away from the screen, you might find me exploring new tech communiti
 - 🎨 &nbsp;Clean UI design and great user experiences
 
 <br clear="right"/>
+
 ---
 
 ## 🛠️ Skills & Technologies
@@ -229,13 +231,10 @@ When I step away from the screen, you might find me exploring new tech communiti
 ---
 
 ## 📊 GitHub Stats
-
-<div align="center">
-
-[![Moynul's GitHub Stats](https://github-readme-stats.vercel.app/api?username=md-moynul&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
-[![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=md-moynul&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
-
-</div>
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=md-moynul&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=md-moynul&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 <div align="center">
 
