@@ -186,46 +186,7 @@ When I step away from the screen, you might find me exploring new tech communiti
       A comprehensive platform for booking sports slots and managing venues. Features JWT authentication, real-time updates, and smooth user experience.
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🐄 QurbaniHat</h3>
-      <b>Livestock Booking Platform</b>
-      <br/><br/>
-      <img src="https://github.com/user-attachments/assets/64fa870d-bdfe-41ef-99c3-e0020ac56a27" width="100%" alt="QurbaniHat" style="border-radius: 10px;" />
-      <br/><br/>
-      <a href="https://qurbani-hat-nine.vercel.app/">
-        <img src="https://img.shields.io/badge/Live-Demo-6366F1?style=flat-square&logo=vercel&logoColor=white" />
-      </a>
-      <a href="https://github.com/md-moynul/qurbani-hat">
-        <img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" />
-      </a>
-      <br/>
-      <img src="https://img.shields.io/badge/Next.js-000?style=flat-square&logo=next.js" />
-      <img src="https://img.shields.io/badge/Better_Auth-6366F1?style=flat-square&logoColor=white" />
-      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-      <br/><br/>
-      Modern platform for browsing, filtering, and booking livestock. Implements secure authentication and real-time search/filter functionality.
-    </td>
-    <td width="50%" valign="top">
-      <h3>✅ Keen Keeper</h3>
-      <b>Smart Task Management Platform</b>
-      <br/><br/>
-      <img src="https://github.com/user-attachments/assets/4806a159-ff9d-4683-bb5b-a20749e8f406" width="100%" alt="Keen Keeper" style="border-radius: 10px;" />
-      <br/><br/>
-      <a href="https://keen-keeper-iota.vercel.app/">
-        <img src="https://img.shields.io/badge/Live-Demo-6366F1?style=flat-square&logo=vercel&logoColor=white" />
-      </a>
-      <a href="https://github.com/md-moynul/keen-keeper">
-        <img src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" />
-      </a>
-      <br/>
-      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-      <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-      <br/><br/>
-      Intuitive task manager with drag-and-drop functionality, categorization, and progress tracking.
-    </td>
-  </tr>
+ 
 </table>
 
 ---
