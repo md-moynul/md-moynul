@@ -49,7 +49,7 @@ When I step away from the screen, you might find me exploring new tech communiti
 ## 💁 Talking about Personal Stuff
 ---
 
-<img align="right" src="https://raw.githubusercontent.com/md-moynul/md-moynul/main/giftCoding.gif" width="320" />
+<img align="right" src="https://github.com/user-attachments/assets/059bc0db-46b7-4ec7-a2cb-f9f44bad20bf" width="320" alt="giftCoding" />
 
 - 🛠️ &nbsp;Currently working with **HTML5, CSS3, JavaScript, React, Tailwind CSS, Node.js, MongoDB**
 - 🚀 &nbsp;Exploring **modern Frontend Development**, improving skills in **React, Next.js, JavaScript (ES6+)**
