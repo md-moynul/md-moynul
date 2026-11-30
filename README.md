@@ -8,7 +8,7 @@
 <!-- <img width="1400" height="349" alt="1780512258644" src="https://github.com/user-attachments/assets/8b4d2b85-3ff2-475e-9ce9-b273cbe41c55" /> -->
 
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=500&lines=Full-Stack+Developer+%7C+MERN+Stack;React+%7C+Next.js+%7C+Node.js+%7C+MongoDB;Open+to+Internships+%26+Junior+Roles;Let's+Build+Something+Great!+%F0%9F%A4%9D" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=6366F1&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Moynul+%F0%9F%91%8B;Full-Stack+Developer+%28MERN%29;I+build+scalable+apps+with+Next.js+%26+Node.js;Open+to+internships+%26+junior+roles" alt="Typing SVG" />
 
 <br/>
 
