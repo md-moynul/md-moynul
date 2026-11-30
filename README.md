@@ -1,10 +1,11 @@
+<!-- <img width="3168" height="792" alt="moynul-banner-social@2x" src="https://github.com/user-attachments/assets/4cc460d7-53c2-49d0-8b12-bcb1de189cf0" /> -->
 <!-- <img width="1600" height="1200" alt="kurbani-hat" src="https://github.com/user-attachments/assets/64fa870d-bdfe-41ef-99c3-e0020ac56a27" />
 <img width="1600" height="1200" alt="keenkeper" src="https://github.com/user-attachments/assets/4806a159-ff9d-4683-bb5b-a20749e8f406" />
 <img width="1600" height="1200" alt="recipely" src="https://github.com/user-attachments/assets/f4487d0a-8cf8-4fb9-b371-b249e1bad6e8" />
 <img width="1600" height="1200" alt="pizzapoint" src="https://github.com/user-attachments/assets/702832d8-d343-4d90-8089-845bcc0d480b" />
 <img width="1600" height="1200" alt="smart-health" src="https://github.com/user-attachments/assets/ea371994-b7e2-44d5-9e56-29042eef8339" />
 <div align="center"> -->
-<img width="1584" height="396" alt="Grey and Black Simple Marketing LinkedIn Banner" src="https://github.com/user-attachments/assets/b9e7411e-6b6d-4fc9-91a6-de27417ff805" />
+<img width="1584" height="396" alt="Grey and Black Simple Marketing LinkedIn Banner" src="https://github.com/user-attachments/assets/4cc460d7-53c2-49d0-8b12-bcb1de189cf0" />
 <!-- <img width="1400" height="349" alt="1780512258644" src="https://github.com/user-attachments/assets/8b4d2b85-3ff2-475e-9ce9-b273cbe41c55" /> -->
 
 <div align="center">
